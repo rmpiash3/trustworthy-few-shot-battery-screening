@@ -1,0 +1,9 @@
+test,in_dist,ood,detector,AUROC,FPR95,flag_rate_ood,flag_rate_in_dist_val,n_in_val,n_ood
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,1.0,0.0,1.0,0.07692307692307693,13.0,25.0
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,1.0,0.0,1.0,0.07692307692307693,13.0,25.0
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,1.0,0.0,1.0,0.11111111111111112,9.0,7.0
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,1.0,0.0,1.0,0.11111111111111112,9.0,7.0
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,1.0,0.0,1.0,0.07692307692307693,13.0,52.0
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,1.0,0.0,1.0,0.07692307692307693,13.0,52.0
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,1.0,0.0,1.0,0.1,10.0,67.0
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,1.0,0.0,1.0,0.1,10.0,67.0

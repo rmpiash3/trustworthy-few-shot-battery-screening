@@ -1,0 +1,7 @@
+{
+  "name": "manuscript-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Builds the revised manuscript and Supplementary Material (.docx) from results/Day31_ReviewerRevision",
+  "dependencies": { "docx": "9.17.0" }
+}

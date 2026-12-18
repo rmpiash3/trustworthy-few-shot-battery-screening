@@ -1,0 +1,81 @@
+test,in_dist,ood,detector,repeat,AUROC,FPR95,flag_rate_ood,flag_rate_in_dist_val,n_in_val,n_ood
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,0,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,1,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,2,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,3,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,4,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,5,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,6,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,7,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,8,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,Mahalanobis,9,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,0,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,1,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,2,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,3,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,4,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,5,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,6,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,7,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,8,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,Mahalanobis,9,1.0,0.0,1.0,0.1,10,67
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,0,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,1,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,2,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,3,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,4,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,5,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,6,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,7,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,8,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,Mahalanobis,9,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,0,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,1,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,2,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,3,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,4,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,5,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,6,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,7,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,8,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,Mahalanobis,9,1.0,0.0,1.0,0.1111111111111111,9,7
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,0,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,1,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,2,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,3,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,4,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,5,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,6,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,7,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,8,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,2.1Ah NMC,21Ah NMC,KNN,9,1.0,0.0,1.0,0.07692307692307693,13,52
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,0,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,1,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,2,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,3,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,4,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,5,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,6,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,7,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,8,1.0,0.0,1.0,0.1,10,67
+within-NMC capacity format,21Ah NMC,2.1Ah NMC,KNN,9,1.0,0.0,1.0,0.1,10,67
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,0,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,1,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,2,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,3,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,4,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,5,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,6,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,7,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,8,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,10Ah LMO SOH>=80%,10Ah LMO SOH<70%,KNN,9,1.0,0.0,1.0,0.07692307692307693,13,25
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,0,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,1,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,2,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,3,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,4,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,5,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,6,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,7,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,8,1.0,0.0,1.0,0.1111111111111111,9,7
+low-SOH (<70%) as anomaly,2.1Ah NMC SOH>=80%,2.1Ah NMC SOH<70%,KNN,9,1.0,0.0,1.0,0.1111111111111111,9,7

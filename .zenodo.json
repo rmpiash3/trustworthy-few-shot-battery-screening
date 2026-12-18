@@ -1,0 +1,49 @@
+{
+    "title":  "Code and results for: Label-efficient pulse screening of heterogeneous second-life lithium-ion batteries with target-calibrated conformal intervals and abstention",
+    "upload_type":  "software",
+    "version":  "1.0.0",
+    "description":  "\u003cp\u003eReproducibility package for the manuscript \"Label-efficient pulse screening of heterogeneous second-life lithium-ion batteries with target-calibrated conformal intervals and abstention\". It contains the analysis code (state-free relative pulse representation, few-shot adaptation, target-calibrated split-conformal intervals, applicability-domain gate and A/B/C/D screening with abstention), derived result tables, figures, the scripts that build the manuscript and Supplementary Material, and provenance documentation. Third-party raw battery data are not redistributed; see data/README_DATA_ACCESS.md.\u003c/p\u003e",
+    "creators":  [
+                     {
+                         "name":  "Piash, Riad Mahamud",
+                         "affiliation":  "Department of Mechanical Engineering, Dhaka University of Engineering \u0026 Technology, Gazipur-1707, Bangladesh"
+                     }
+                 ],
+    "license":  "MIT",
+    "access_right":  "open",
+    "keywords":  [
+                     "lithium-ion battery",
+                     "second-life battery",
+                     "state of health",
+                     "pulse test",
+                     "few-shot adaptation",
+                     "conformal prediction",
+                     "selective prediction",
+                     "battery screening"
+                 ],
+    "related_identifiers":  [
+                                {
+                                    "identifier":  "10.1038/s41467-024-54454-0",
+                                    "relation":  "references",
+                                    "scheme":  "doi",
+                                    "resource_type":  "publication-article"
+                                },
+                                {
+                                    "identifier":  "arXiv:2502.16848",
+                                    "relation":  "references",
+                                    "scheme":  "arxiv",
+                                    "resource_type":  "publication-preprint"
+                                },
+                                {
+                                    "identifier":  "10.5281/zenodo.23634967",
+                                    "relation":  "references",
+                                    "scheme":  "doi",
+                                    "resource_type":  "dataset"
+                                },
+                                {
+                                    "identifier":  "https://github.com/rmpiash3/trustworthy-few-shot-battery-screening",
+                                    "relation":  "isSupplementTo",
+                                    "scheme":  "url"
+                                }
+                            ]
+}

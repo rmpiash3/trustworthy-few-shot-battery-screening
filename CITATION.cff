@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and this software release."
+title: "Code and results for: Label-efficient pulse screening of heterogeneous second-life lithium-ion batteries with target-calibrated conformal intervals and abstention"
+type: software
+version: 1.0.0
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/rmpiash3/trustworthy-few-shot-battery-screening"
+authors:
+  - family-names: "Piash"
+    given-names: "Riad Mahamud"
+    affiliation: "Department of Mechanical Engineering, Dhaka University of Engineering & Technology, Gazipur-1707, Bangladesh"
+keywords:
+  - lithium-ion battery
+  - second-life battery
+  - state of health
+  - few-shot adaptation
+  - conformal prediction
+  - battery screening

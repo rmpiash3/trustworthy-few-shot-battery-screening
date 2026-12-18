@@ -1,0 +1,1103 @@
+{
+ "Reference_01.ris": {
+  "doi": "10.1016/j.rser.2018.04.035",
+  "found": true,
+  "title": "Battery second life: Hype, hope or reality? A critical review of the state of the art",
+  "authors": [
+   "Martinez-Laserna, E.",
+   "Gandiaga, I.",
+   "Sarasketa-Zabala, E.",
+   "Badeda, J.",
+   "Stroe, D.-I.",
+   "Swierczynski, M.",
+   "Goikoetxea, A."
+  ],
+  "journal": "Renewable and Sustainable Energy Reviews",
+  "year": 2018,
+  "volume": "93",
+  "issue": null,
+  "page": "701-718",
+  "article_number": null,
+  "ris_title": "Battery second life: Hype, hope or reality? A critical review of the state of the art"
+ },
+ "Reference_02.ris": {
+  "doi": "10.1038/s41467-024-54454-0",
+  "found": true,
+  "title": "Generative learning assisted state-of-health estimation for sustainable battery recycling with random retirement conditions",
+  "authors": [
+   "Tao, Shengyu",
+   "Ma, Ruifei",
+   "Zhao, Zixi",
+   "Ma, Guangyuan",
+   "Su, Lin",
+   "Chang, Heng",
+   "Chen, Yuou",
+   "Liu, Haizhou",
+   "Liang, Zheng",
+   "Cao, Tingwei",
+   "Ji, Haocheng",
+   "Han, Zhiyuan",
+   "Lu, Minyan",
+   "Yang, Huixiong",
+   "Wen, Zongguo",
+   "Yao, Jianhua",
+   "Yu, Rong",
+   "Wei, Guodan",
+   "Li, Yang",
+   "Zhang, Xuan",
+   "Xu, Tingyang",
+   "Zhou, Guangmin"
+  ],
+  "journal": "Nature Communications",
+  "year": 2024,
+  "volume": "15",
+  "issue": "1",
+  "page": null,
+  "article_number": "10154",
+  "ris_title": "Generative learning assisted state-of-health estimation for sustainable battery recycling with random retirement conditions"
+ },
+ "Reference_03.ris": {
+  "doi": "10.1109/TNNLS.2022.3176925",
+  "found": true,
+  "title": "A Transfer Learning-Based Method for Personalized State of Health Estimation of Lithium-Ion Batteries",
+  "authors": [
+   "Ma, Guijun",
+   "Xu, Songpei",
+   "Yang, Tao",
+   "Du, Zhenbang",
+   "Zhu, Limin",
+   "Ding, Han",
+   "Yuan, Ye"
+  ],
+  "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+  "year": 2024,
+  "volume": "35",
+  "issue": "1",
+  "page": "759-769",
+  "article_number": null,
+  "ris_title": "A Transfer Learning-Based Method for Personalized State of Health Estimation of Lithium-Ion Batteries"
+ },
+ "Reference_04.ris": {
+  "doi": "10.1016/j.energy.2025.139376",
+  "found": true,
+  "title": "A cross-material lithium-ion battery state of health estimation method based on three-stage domain adaptation",
+  "authors": [
+   "Li, Haoyuan",
+   "Li, Xiaoyu",
+   "Dong, Yang",
+   "Hang, Hanyuan",
+   "Tian, Yong",
+   "Tian, Jindong"
+  ],
+  "journal": "Energy",
+  "year": 2025,
+  "volume": "341",
+  "issue": null,
+  "page": "139376",
+  "article_number": "139376",
+  "ris_title": "A cross-material lithium-ion battery state of health estimation method based on three-stage domain adaptation"
+ },
+ "Reference_05.ris": {
+  "doi": "10.1561/2200000101",
+  "found": true,
+  "title": "Conformal Prediction: A Gentle Introduction",
+  "authors": [
+   "Angelopoulos, Anastasios N.",
+   "Bates, Stephen"
+  ],
+  "journal": "Foundations and Trends® in Machine Learning",
+  "year": 2023,
+  "volume": "16",
+  "issue": "4",
+  "page": "494-591",
+  "article_number": null,
+  "ris_title": "Conformal Prediction: A Gentle Introduction"
+ },
+ "Reference_06.ris": {
+  "doi": null,
+  "ris_title": "Conformalized Quantile Regression"
+ },
+ "Reference_07.ris": {
+  "doi": null,
+  "ris_title": "A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks"
+ },
+ "Reference_08.ris": {
+  "doi": null,
+  "ris_title": "Selective Classification for Deep Neural Networks"
+ },
+ "Reference_09.ris": {
+  "doi": "10.1016/j.jpowsour.2011.10.013",
+  "found": true,
+  "title": "A comparative study of equivalent circuit models for Li-ion batteries",
+  "authors": [
+   "Hu, Xiaosong",
+   "Li, Shengbo",
+   "Peng, Huei"
+  ],
+  "journal": "Journal of Power Sources",
+  "year": 2012,
+  "volume": "198",
+  "issue": null,
+  "page": "359-367",
+  "article_number": null,
+  "ris_title": "A comparative study of equivalent circuit models for Li-ion batteries"
+ },
+ "Reference_10.ris": {
+  "doi": "10.5281/zenodo.18630889",
+  "found": false,
+  "error": "HTTP Error 404: Not Found",
+  "ris_title": "Second-life LFP battery dataset"
+ },
+ "Reference_11.ris": {
+  "doi": "10.5281/zenodo.23634967",
+  "found": false,
+  "error": "HTTP Error 404: Not Found",
+  "ris_title": "A rapid and scalable observable for battery capacity loss detection enabled by symmetric bipolar pulse perturbations"
+ },
+ "Reference_12.ris": {
+  "doi": "10.1038/s41467-024-52030-0",
+  "found": true,
+  "title": "Pathway decisions for reuse and recycling of retired lithium-ion batteries considering economic and environmental functions",
+  "authors": [
+   "Ma, Ruifei",
+   "Tao, Shengyu",
+   "Sun, Xin",
+   "Ren, Yifang",
+   "Sun, Chongbo",
+   "Ji, Guanjun",
+   "Xu, Jiahe",
+   "Wang, Xuecen",
+   "Zhang, Xuan",
+   "Wu, Qiuwei",
+   "Zhou, Guangmin"
+  ],
+  "journal": "Nature Communications",
+  "year": 2024,
+  "volume": "15",
+  "issue": "1",
+  "page": null,
+  "article_number": "7641",
+  "ris_title": "Pathway decisions for reuse and recycling of retired lithium-ion batteries considering economic and environmental functions"
+ },
+ "Reference_13.ris": {
+  "doi": "10.1016/j.apenergy.2024.123542",
+  "found": true,
+  "title": "State of Health (SoH) estimation methods for second life lithium-ion battery—Review and challenges",
+  "authors": [
+   "S, Vignesh",
+   "Che, Hang Seng",
+   "Selvaraj, Jeyraj",
+   "Tey, Kok Soon",
+   "Lee, Jia Woon",
+   "Shareef, Hussain",
+   "Errouissi, Rachid"
+  ],
+  "journal": "Applied Energy",
+  "year": 2024,
+  "volume": "369",
+  "issue": null,
+  "page": "123542",
+  "article_number": "123542",
+  "ris_title": "State of Health (SoH) estimation methods for second life lithium-ion battery—Review and challenges"
+ },
+ "Reference_14.ris": {
+  "doi": "10.1016/j.est.2022.106295",
+  "found": true,
+  "title": "Accelerated state of health estimation of second life lithium-ion batteries via electrochemical impedance spectroscopy tests and machine learning techniques",
+  "authors": [
+   "Faraji-Niri, Mona",
+   "Rashid, Muhammad",
+   "Sansom, Jonathan",
+   "Sheikh, Muhammad",
+   "Widanage, Dhammika",
+   "Marco, James"
+  ],
+  "journal": "Journal of Energy Storage",
+  "year": 2023,
+  "volume": "58",
+  "issue": null,
+  "page": "106295",
+  "article_number": "106295",
+  "ris_title": "Accelerated state of health estimation of second life lithium-ion batteries via electrochemical impedance spectroscopy tests and machine learning techniques"
+ },
+ "Reference_15.ris": {
+  "doi": "10.1016/j.etran.2023.100255",
+  "found": true,
+  "title": "Fast screening of lithium-ion batteries for second use with pack-level testing and machine learning",
+  "authors": [
+   "Yang, Sijia",
+   "Zhang, Caiping",
+   "Jiang, Jiuchun",
+   "Zhang, Weige",
+   "Chen, Haoze",
+   "Jiang, Yan",
+   "Sauer, Dirk Uwe",
+   "Li, Weihan"
+  ],
+  "journal": "eTransportation",
+  "year": 2023,
+  "volume": "17",
+  "issue": null,
+  "page": "100255",
+  "article_number": "100255",
+  "ris_title": "Fast screening of lithium-ion batteries for second use with pack-level testing and machine learning"
+ },
+ "Reference_16.ris": {
+  "doi": "10.1021/acsenergylett.2c01898",
+  "found": true,
+  "title": "Fast Clustering of Retired Lithium-Ion Batteries for Secondary Life with a Two-Step Learning Method",
+  "authors": [
+   "Ran, Aihua",
+   "Liang, Zheng",
+   "Chen, Shuxiao",
+   "Cheng, Ming",
+   "Sun, Chongbo",
+   "Ma, Feiyue",
+   "Wang, Kang",
+   "Li, Baohua",
+   "Zhou, Guangmin",
+   "Zhang, Xuan",
+   "Kang, Feiyu",
+   "Wei, Guodan"
+  ],
+  "journal": "ACS Energy Letters",
+  "year": 2022,
+  "volume": "7",
+  "issue": "11",
+  "page": "3817-3825",
+  "article_number": null,
+  "ris_title": "Fast Clustering of Retired Lithium-Ion Batteries for Secondary Life with a Two-Step Learning Method"
+ },
+ "Reference_17.ris": {
+  "doi": "10.1038/s41467-023-43883-y",
+  "found": true,
+  "title": "Collaborative and privacy-preserving retired battery sorting for profitable direct recycling via federated machine learning",
+  "authors": [
+   "Tao, Shengyu",
+   "Liu, Haizhou",
+   "Sun, Chongbo",
+   "Ji, Haocheng",
+   "Ji, Guanjun",
+   "Han, Zhiyuan",
+   "Gao, Runhua",
+   "Ma, Jun",
+   "Ma, Ruifei",
+   "Chen, Yuou",
+   "Fu, Shiyi",
+   "Wang, Yu",
+   "Sun, Yaojie",
+   "Rong, Yu",
+   "Zhang, Xuan",
+   "Zhou, Guangmin",
+   "Sun, Hongbin"
+  ],
+  "journal": "Nature Communications",
+  "year": 2023,
+  "volume": "14",
+  "issue": "1",
+  "page": null,
+  "article_number": "8032",
+  "ris_title": "Collaborative and privacy-preserving retired battery sorting for profitable direct recycling via federated machine learning"
+ },
+ "Reference_18.ris": {
+  "doi": "10.1016/j.jpowsour.2024.234156",
+  "found": true,
+  "title": "Rapid and sustainable battery health diagnosis for recycling pretreatment using fast pulse test and random forest machine learning",
+  "authors": [
+   "Tao, Shengyu",
+   "Ma, Ruifei",
+   "Chen, Yuou",
+   "Liang, Zheng",
+   "Ji, Haocheng",
+   "Han, Zhiyuan",
+   "Wei, Guodan",
+   "Zhang, Xuan",
+   "Zhou, Guangmin"
+  ],
+  "journal": "Journal of Power Sources",
+  "year": 2024,
+  "volume": "597",
+  "issue": null,
+  "page": "234156",
+  "article_number": "234156",
+  "ris_title": "Rapid and sustainable battery health diagnosis for recycling pretreatment using fast pulse test and random forest machine learning"
+ },
+ "Reference_19.ris": {
+  "doi": "10.1002/eem2.12386",
+  "found": true,
+  "title": "Fast Remaining Capacity Estimation for Lithium‐ion Batteries Based on Short‐time Pulse Test and Gaussian Process Regression",
+  "authors": [
+   "Ran, Aihua",
+   "Cheng, Ming",
+   "Chen, Shuxiao",
+   "Liang, Zheng",
+   "Zhou, Zihao",
+   "Zhou, Guangmin",
+   "Kang, Feiyu",
+   "Zhang, Xuan",
+   "Li, Baohua",
+   "Wei, Guodan"
+  ],
+  "journal": "ENERGY &amp; ENVIRONMENTAL MATERIALS",
+  "year": 2022,
+  "volume": "6",
+  "issue": "3",
+  "page": null,
+  "article_number": "e12386",
+  "ris_title": "Fast Remaining Capacity Estimation for Lithium-ion Batteries Based on Short-time Pulse Test and Gaussian Process Regression"
+ },
+ "Reference_20.ris": {
+  "doi": "10.1016/j.jpowsour.2024.235813",
+  "found": true,
+  "title": "Rapid estimation of lithium-ion battery capacity and resistances from short duration current pulses",
+  "authors": [
+   "Nowacki, Benjamin",
+   "Ramamurthy, Jayanth",
+   "Thelen, Adam",
+   "Tischer, Chad",
+   "Pint, Cary L.",
+   "Hu, Chao"
+  ],
+  "journal": "Journal of Power Sources",
+  "year": 2025,
+  "volume": "628",
+  "issue": null,
+  "page": "235813",
+  "article_number": "235813",
+  "ris_title": "Rapid estimation of lithium-ion battery capacity and resistances from short duration current pulses"
+ },
+ "Reference_21.ris": {
+  "doi": "10.1016/j.apenergy.2024.124820",
+  "found": true,
+  "title": "Path signature-based life prognostics of Li-ion battery using pulse test data",
+  "authors": [
+   "Ibraheem, Rasheed",
+   "Dechent, Philipp",
+   "dos Reis, Gonçalo"
+  ],
+  "journal": "Applied Energy",
+  "year": 2025,
+  "volume": "378",
+  "issue": null,
+  "page": "124820",
+  "article_number": "124820",
+  "ris_title": "Path signature-based life prognostics of Li-ion battery using pulse test data"
+ },
+ "Reference_22.ris": {
+  "doi": "10.1016/j.apenergy.2023.121991",
+  "found": true,
+  "title": "Data-driven capacity estimation for lithium-ion batteries with feature matching based transfer learning method",
+  "authors": [
+   "Fu, Shiyi",
+   "Tao, Shengyu",
+   "Fan, Hongtao",
+   "He, Kun",
+   "Liu, Xutao",
+   "Tao, Yulin",
+   "Zuo, Junxiong",
+   "Zhang, Xuan",
+   "Wang, Yu",
+   "Sun, Yaojie"
+  ],
+  "journal": "Applied Energy",
+  "year": 2024,
+  "volume": "353",
+  "issue": null,
+  "page": "121991",
+  "article_number": "121991",
+  "ris_title": "Data-driven capacity estimation for lithium-ion batteries with feature matching based transfer learning method"
+ },
+ "Reference_23.ris": {
+  "doi": "10.1016/j.xcrp.2023.101743",
+  "found": true,
+  "title": "Increasing generalization capability of battery health estimation using continual learning",
+  "authors": [
+   "Che, Yunhong",
+   "Zheng, Yusheng",
+   "Onori, Simona",
+   "Hu, Xiaosong",
+   "Teodorescu, Remus"
+  ],
+  "journal": "Cell Reports Physical Science",
+  "year": 2023,
+  "volume": "4",
+  "issue": "12",
+  "page": "101743",
+  "article_number": "101743",
+  "ris_title": "Increasing generalization capability of battery health estimation using continual learning"
+ },
+ "Reference_24.ris": {
+  "doi": "10.1016/j.joule.2024.02.020",
+  "found": true,
+  "title": "Semi-supervised learning for explainable few-shot battery lifetime prediction",
+  "authors": [
+   "Guo, Nanlin",
+   "Chen, Sihui",
+   "Tao, Jun",
+   "Liu, Yang",
+   "Wan, Jiayu",
+   "Li, Xin"
+  ],
+  "journal": "Joule",
+  "year": 2024,
+  "volume": "8",
+  "issue": "6",
+  "page": "1820-1836",
+  "article_number": null,
+  "ris_title": "Semi-supervised learning for explainable few-shot battery lifetime prediction"
+ },
+ "Reference_25.ris": {
+  "doi": "10.1016/j.energy.2024.131294",
+  "found": true,
+  "title": "Battery state of health estimation across electrochemistry and working conditions based on domain adaptation",
+  "authors": [
+   "Liu, Chenghao",
+   "Deng, Zhongwei",
+   "Zhang, Xiaohong",
+   "Bao, Huanhuan",
+   "Cheng, Duanqian"
+  ],
+  "journal": "Energy",
+  "year": 2024,
+  "volume": "297",
+  "issue": null,
+  "page": "131294",
+  "article_number": "131294",
+  "ris_title": "Battery state of health estimation across electrochemistry and working conditions based on domain adaptation"
+ },
+ "Reference_26.ris": {
+  "doi": "10.1016/j.est.2023.109358",
+  "found": true,
+  "title": "A novel unsupervised domain adaptation-based method for lithium-ion batteries state of health prognostic",
+  "authors": [
+   "Qiu, Xianghui",
+   "Bai, Yu",
+   "Wang, Shuangfeng"
+  ],
+  "journal": "Journal of Energy Storage",
+  "year": 2024,
+  "volume": "75",
+  "issue": null,
+  "page": "109358",
+  "article_number": "109358",
+  "ris_title": "A novel unsupervised domain adaptation-based method for lithium-ion batteries state of health prognostic"
+ },
+ "Reference_27.ris": {
+  "doi": "10.1016/j.est.2024.111197",
+  "found": true,
+  "title": "A self-attention knowledge domain adaptation network for commercial lithium-ion batteries state-of-health estimation under shallow cycles",
+  "authors": [
+   "Chen, Xin",
+   "Qin, Yuwen",
+   "Zhao, Weidong",
+   "Yang, Qiming",
+   "Cai, Ningbo",
+   "Wu, Kai"
+  ],
+  "journal": "Journal of Energy Storage",
+  "year": 2024,
+  "volume": "86",
+  "issue": null,
+  "page": "111197",
+  "article_number": "111197",
+  "ris_title": "A self-attention knowledge domain adaptation network for commercial lithium-ion batteries state-of-health estimation under shallow cycles"
+ },
+ "Reference_28.ris": {
+  "doi": "10.1016/j.energy.2024.130779",
+  "found": true,
+  "title": "Deep transfer learning enables battery state of charge and state of health estimation",
+  "authors": [
+   "Yang, Yongsong",
+   "Xu, Yuchen",
+   "Nie, Yuwei",
+   "Li, Jianming",
+   "Liu, Shizhuo",
+   "Zhao, Lijun",
+   "Yu, Quanqing",
+   "Zhang, Chengming"
+  ],
+  "journal": "Energy",
+  "year": 2024,
+  "volume": "294",
+  "issue": null,
+  "page": "130779",
+  "article_number": "130779",
+  "ris_title": "Deep transfer learning enables battery state of charge and state of health estimation"
+ },
+ "Reference_29.ris": {
+  "doi": "10.1016/j.est.2025.118989",
+  "found": true,
+  "title": "Intelligent domain-generalized second-life EV battery state-of-health estimation",
+  "authors": [
+   "Li, Xiang",
+   "Lin, Yongxin",
+   "Yang, Shaojie",
+   "Zhang, Wei"
+  ],
+  "journal": "Journal of Energy Storage",
+  "year": 2025,
+  "volume": "140",
+  "issue": null,
+  "page": "118989",
+  "article_number": "118989",
+  "ris_title": "Intelligent domain-generalized second-life EV battery state-of-health estimation"
+ },
+ "Reference_30.ris": {
+  "doi": "10.1016/j.energy.2025.138078",
+  "found": true,
+  "title": "Few-shot state-of-health prediction for lithium-ion batteries with LSTM network",
+  "authors": [
+   "Tang, Qingye",
+   "Peng, Haoran",
+   "Wang, Yuhao",
+   "Zhu, Tao",
+   "Ouyang, Yuqi"
+  ],
+  "journal": "Energy",
+  "year": 2025,
+  "volume": "335",
+  "issue": null,
+  "page": "138078",
+  "article_number": "138078",
+  "ris_title": "Few-shot state-of-health prediction for lithium-ion batteries with LSTM network"
+ },
+ "Reference_31.ris": {
+  "doi": "10.1016/j.etran.2026.100582",
+  "found": true,
+  "title": "Empowering knowledge-guided intelligence for accurate and robust few-shot lithium-ion battery state of health estimation",
+  "authors": [
+   "Guo, Ruohan",
+   "Zhang, Kui",
+   "He, Shangyang",
+   "Peng, Dandan",
+   "Song, Jiuyang",
+   "Tian, Jinpeng",
+   "Rayeem, Safwat Khair",
+   "Wang, Huan",
+   "Shen, Weixiang",
+   "Chung, Chi Yung"
+  ],
+  "journal": "eTransportation",
+  "year": 2026,
+  "volume": "28",
+  "issue": null,
+  "page": "100582",
+  "article_number": "100582",
+  "ris_title": "Empowering knowledge-guided intelligence for accurate and robust few-shot lithium-ion battery state of health estimation"
+ },
+ "Reference_32.ris": {
+  "doi": "10.3390/batteries12090359",
+  "found": true,
+  "title": "Domain-Adaptive Mixture-of-Experts for Cross-Dataset Lithium-Ion Battery State-of-Health Prediction via Adaptive Strategy Selection",
+  "authors": [
+   "Liu, Teng",
+   "Li, Wei",
+   "Li, Zhiqiang"
+  ],
+  "journal": "Batteries",
+  "year": 2026,
+  "volume": "12",
+  "issue": "9",
+  "page": "359",
+  "article_number": null,
+  "ris_title": "Domain-Adaptive Mixture-of-Experts for Cross-Dataset Lithium-Ion Battery State-of-Health Prediction via Adaptive Strategy Selection"
+ },
+ "Reference_33.ris": {
+  "doi": "10.1016/j.est.2026.122169",
+  "found": true,
+  "title": "Transfer learning for state-of-health prognostics of lithium-ion batteries: A survey",
+  "authors": [
+   "Wang, Jingchen",
+   "Lu, Jinye",
+   "Liu, Yongliang",
+   "Li, Li",
+   "Wang, Kai"
+  ],
+  "journal": "Journal of Energy Storage",
+  "year": 2026,
+  "volume": "164",
+  "issue": null,
+  "page": "122169",
+  "article_number": "122169",
+  "ris_title": "Transfer learning for state-of-health prognostics of lithium-ion batteries: A survey"
+ },
+ "Reference_34.ris": {
+  "doi": "10.1007/s11581-026-07030-z",
+  "found": true,
+  "title": "Transfer learning for battery health estimation: a comprehensive meta-analysis of models, strategies, and domain transfer scenarios",
+  "authors": [
+   "Özarslan, Ebubekir Buğra",
+   "Kursun, Senem"
+  ],
+  "journal": "Ionics",
+  "year": 2026,
+  "volume": "32",
+  "issue": "4",
+  "page": "3865-3921",
+  "article_number": null,
+  "ris_title": "Transfer learning for battery health estimation: a comprehensive meta-analysis of models, strategies, and domain transfer scenarios"
+ },
+ "Reference_35.ris": {
+  "doi": "10.1038/s44296-024-00011-1",
+  "found": true,
+  "title": "Probabilistic machine learning for battery health diagnostics and prognostics—review and perspectives",
+  "authors": [
+   "Thelen, Adam",
+   "Huan, Xun",
+   "Paulson, Noah",
+   "Onori, Simona",
+   "Hu, Zhen",
+   "Hu, Chao"
+  ],
+  "journal": "npj Materials Sustainability",
+  "year": 2024,
+  "volume": "2",
+  "issue": "1",
+  "page": null,
+  "article_number": "14",
+  "ris_title": "Probabilistic machine learning for battery health diagnostics and prognostics—review and perspectives"
+ },
+ "Reference_36.ris": {
+  "doi": "10.3390/batteries12070255",
+  "found": true,
+  "title": "Toward Trustworthy and Transferable SOH/RUL Estimation for Lithium-Ion Batteries: A Critical Review and Multi-Fidelity Validation Framework from Laboratory Cells to Real-World Packs",
+  "authors": [
+   "Rizanov, Stefan",
+   "Stoynova, Anna",
+   "Mihov, Georgy"
+  ],
+  "journal": "Batteries",
+  "year": 2026,
+  "volume": "12",
+  "issue": "7",
+  "page": "255",
+  "article_number": null,
+  "ris_title": "Toward Trustworthy and Transferable SOH/RUL Estimation for Lithium-Ion Batteries: A Critical Review and Multi-Fidelity Validation Framework from Laboratory Cells to Real-World Packs"
+ },
+ "Reference_37.ris": {
+  "doi": "10.3390/electronics13203991",
+  "found": true,
+  "title": "Data-Driven State of Health Interval Prediction for Lithium-Ion Batteries",
+  "authors": [
+   "Song, Ziyao",
+   "Zhang, Han",
+   "Jia, Jianfang"
+  ],
+  "journal": "Electronics",
+  "year": 2024,
+  "volume": "13",
+  "issue": "20",
+  "page": "3991",
+  "article_number": null,
+  "ris_title": "Data-Driven State of Health Interval Prediction for Lithium-Ion Batteries"
+ },
+ "Reference_38.ris": {
+  "doi": "10.3390/batteries10030079",
+  "found": true,
+  "title": "A Review of the Technical Challenges and Solutions in Maximising the Potential Use of Second Life Batteries from Electric Vehicles",
+  "authors": [
+   "Salek, Farhad",
+   "Resalati, Shahaboddin",
+   "Babaie, Meisam",
+   "Henshall, Paul",
+   "Morrey, Denise",
+   "Yao, Lei"
+  ],
+  "journal": "Batteries",
+  "year": 2024,
+  "volume": "10",
+  "issue": "3",
+  "page": "79",
+  "article_number": null,
+  "ris_title": "A Review of the Technical Challenges and Solutions in Maximising the Potential Use of Second Life Batteries from Electric Vehicles"
+ },
+ "Reference_39.ris": {
+  "doi": "10.3389/fchem.2024.1358417",
+  "found": true,
+  "title": "Lithium-ion battery second life: pathways, challenges and outlook",
+  "authors": [
+   "Patel, Anisha N.",
+   "Lander, Laura",
+   "Ahuja, Jyoti",
+   "Bulman, James",
+   "Lum, James K. H.",
+   "Pople, Julian O. D.",
+   "Hales, Alastair",
+   "Patel, Yatish",
+   "Edge, Jacqueline S."
+  ],
+  "journal": "Frontiers in Chemistry",
+  "year": 2024,
+  "volume": "12",
+  "issue": null,
+  "page": null,
+  "article_number": "1358417",
+  "ris_title": "Lithium-ion battery second life: pathways, challenges and outlook"
+ },
+ "Reference_40.ris": {
+  "doi": "10.1016/j.rser.2023.114191",
+  "found": true,
+  "title": "Challenges and opportunities for second-life batteries: Key technologies and economy",
+  "authors": [
+   "Gu, Xubo",
+   "Bai, Hanyu",
+   "Cui, Xiaofan",
+   "Zhu, Juner",
+   "Zhuang, Weichao",
+   "Li, Zhaojian",
+   "Hu, Xiaosong",
+   "Song, Ziyou"
+  ],
+  "journal": "Renewable and Sustainable Energy Reviews",
+  "year": 2024,
+  "volume": "192",
+  "issue": null,
+  "page": "114191",
+  "article_number": "114191",
+  "ris_title": "Challenges and opportunities for second-life batteries: Key technologies and economy"
+ },
+ "Reference_41.ris": {
+  "doi": "10.3390/batteries10120452",
+  "found": true,
+  "title": "Repurposing Second-Life EV Batteries to Advance Sustainable Development: A Comprehensive Review",
+  "authors": [
+   "Akram, Muhammad Nadeem",
+   "Abdul-Kader, Walid"
+  ],
+  "journal": "Batteries",
+  "year": 2024,
+  "volume": "10",
+  "issue": "12",
+  "page": "452",
+  "article_number": null,
+  "ris_title": "Repurposing Second-Life EV Batteries to Advance Sustainable Development: A Comprehensive Review"
+ },
+ "Reference_42.ris": {
+  "doi": "10.1016/j.xcrp.2023.101596",
+  "found": true,
+  "title": "Automated feature extraction to integrate field and laboratory data for aging diagnosis of automotive lithium-ion batteries",
+  "authors": [
+   "Steininger, Valentin",
+   "Rumpf, Katharina",
+   "Hüsson, Peter",
+   "Li, Weihan",
+   "Sauer, Dirk Uwe"
+  ],
+  "journal": "Cell Reports Physical Science",
+  "year": 2023,
+  "volume": "4",
+  "issue": "10",
+  "page": "101596",
+  "article_number": "101596",
+  "ris_title": "Automated feature extraction to integrate field and laboratory data for aging diagnosis of automotive lithium-ion batteries"
+ },
+ "Reference_43.ris": {
+  "doi": "10.1021/acsenergylett.3c01012",
+  "found": true,
+  "title": "Battery Cross-Operation-Condition Lifetime Prediction via Interpretable Feature Engineering Assisted Adaptive Machine Learning",
+  "authors": [
+   "Tao, Shengyu",
+   "Sun, Chongbo",
+   "Fu, Shiyi",
+   "Wang, Yu",
+   "Ma, Ruifei",
+   "Han, Zhiyuan",
+   "Sun, Yaojie",
+   "Li, Yang",
+   "Wei, Guodan",
+   "Zhang, Xuan",
+   "Zhou, Guangmin",
+   "Sun, Hongbin"
+  ],
+  "journal": "ACS Energy Letters",
+  "year": 2023,
+  "volume": "8",
+  "issue": "8",
+  "page": "3269-3279",
+  "article_number": null,
+  "ris_title": "Battery Cross-Operation-Condition Lifetime Prediction via Interpretable Feature Engineering Assisted Adaptive Machine Learning"
+ },
+ "Reference_44.ris": {
+  "doi": "10.1016/j.joule.2023.04.002",
+  "found": true,
+  "title": "Battery passports for promoting electric vehicle resale and repurposing",
+  "authors": [
+   "Weng, Andrew",
+   "Dufek, Eric",
+   "Stefanopoulou, Anna"
+  ],
+  "journal": "Joule",
+  "year": 2023,
+  "volume": "7",
+  "issue": "5",
+  "page": "837-842",
+  "article_number": null,
+  "ris_title": "Battery passports for promoting electric vehicle resale and repurposing"
+ },
+ "Reference_45.ris": {
+  "doi": "10.1016/j.joule.2023.04.001",
+  "found": true,
+  "title": "The primary obstacle to unlocking large-scale battery digital twins",
+  "authors": [
+   "Bai, Hanyu",
+   "Hu, Xiaosong",
+   "Song, Ziyou"
+  ],
+  "journal": "Joule",
+  "year": 2023,
+  "volume": "7",
+  "issue": "5",
+  "page": "855-857",
+  "article_number": null,
+  "ris_title": "The primary obstacle to unlocking large-scale battery digital twins"
+ },
+ "Reference_46.ris": {
+  "doi": "10.1016/j.jpowsour.2022.231663",
+  "found": true,
+  "title": "A second life Li-ion battery ageing model with uncertainties: From cell to pack analysis",
+  "authors": [
+   "Seger, Pedro V.H.",
+   "Thivel, Pierre-Xavier",
+   "Riu, Delphine"
+  ],
+  "journal": "Journal of Power Sources",
+  "year": 2022,
+  "volume": "541",
+  "issue": null,
+  "page": "231663",
+  "article_number": "231663",
+  "ris_title": "A second life Li-ion battery ageing model with uncertainties: From cell to pack analysis"
+ },
+ "Reference_47.ris": {
+  "doi": "10.1016/j.asoc.2022.109515",
+  "found": true,
+  "title": "Quantum assimilation-based data augmentation for state of health prediction of lithium-ion batteries with peculiar degradation paths",
+  "authors": [
+   "Gao, Haotian",
+   "Lin, Kunsong",
+   "Cui, Yuxuan",
+   "Chen, Yunxia"
+  ],
+  "journal": "Applied Soft Computing",
+  "year": 2022,
+  "volume": "129",
+  "issue": null,
+  "page": "109515",
+  "article_number": "109515",
+  "ris_title": "Quantum assimilation-based data augmentation for state of health prediction of lithium-ion batteries with peculiar degradation paths"
+ },
+ "Reference_48.ris": {
+  "doi": "10.1016/j.joule.2024.07.002",
+  "found": true,
+  "title": "Temperature excavation to boost machine learning battery thermochemical predictions",
+  "authors": [
+   "Wang, Yu",
+   "Feng, Xuning",
+   "Guo, Dongxu",
+   "Hsu, Hungjen",
+   "Hou, Junxian",
+   "Zhang, Fangshu",
+   "Xu, Chengshan",
+   "Chen, Xiang",
+   "Wang, Li",
+   "Zhang, Qiang",
+   "Ouyang, Minggao"
+  ],
+  "journal": "Joule",
+  "year": 2024,
+  "volume": "8",
+  "issue": "9",
+  "page": "2639-2651",
+  "article_number": null,
+  "ris_title": "Temperature excavation to boost machine learning battery thermochemical predictions"
+ },
+ "Reference_49.ris": {
+  "doi": "10.1016/j.apenergy.2024.123871",
+  "found": true,
+  "title": "Physically rational data augmentation for energy consumption estimation of electric vehicles",
+  "authors": [
+   "Ma, Yifan",
+   "Sun, Wei",
+   "Zhao, Zhoulun",
+   "Gu, Leqi",
+   "Zhang, Hui",
+   "Jin, Yucheng",
+   "Yuan, Xinmei"
+  ],
+  "journal": "Applied Energy",
+  "year": 2024,
+  "volume": "373",
+  "issue": null,
+  "page": "123871",
+  "article_number": "123871",
+  "ris_title": "Physically rational data augmentation for energy consumption estimation of electric vehicles"
+ },
+ "Reference_50.ris": {
+  "doi": "10.1016/j.apenergy.2024.122669",
+  "found": true,
+  "title": "Enhancing state of charge and state of energy estimation in Lithium-ion batteries based on a TimesNet model with Gaussian data augmentation and error correction",
+  "authors": [
+   "Zhang, Chu",
+   "Zhang, Yue",
+   "Li, Zhengbo",
+   "Zhang, Zhao",
+   "Nazir, Muhammad Shahzad",
+   "Peng, Tian"
+  ],
+  "journal": "Applied Energy",
+  "year": 2024,
+  "volume": "359",
+  "issue": null,
+  "page": "122669",
+  "article_number": "122669",
+  "ris_title": "Enhancing state of charge and state of energy estimation in Lithium-ion batteries based on a TimesNet model with Gaussian data augmentation and error correction"
+ },
+ "Reference_51.ris": {
+  "doi": "10.1038/s41467-023-38458-w",
+  "found": true,
+  "title": "Deep learning to estimate lithium-ion battery state of health without additional degradation experiments",
+  "authors": [
+   "Lu, Jiahuan",
+   "Xiong, Rui",
+   "Tian, Jinpeng",
+   "Wang, Chenxu",
+   "Sun, Fengchun"
+  ],
+  "journal": "Nature Communications",
+  "year": 2023,
+  "volume": "14",
+  "issue": "1",
+  "page": null,
+  "article_number": "2760",
+  "ris_title": "Deep learning to estimate lithium-ion battery state of health without additional degradation experiments"
+ },
+ "Reference_52.ris": {
+  "doi": "10.1039/D5EE02217G",
+  "found": true,
+  "title": "Immediate remaining capacity estimation of heterogeneous second-life lithium-ion batteries\n                    <i>via</i>\n                    deep generative transfer learning",
+  "authors": [
+   "Tao, Shengyu",
+   "Guo, Ruohan",
+   "Lee, Jaewoong",
+   "Moura, Scott",
+   "Casals, Lluc Canals",
+   "Jiang, Shida",
+   "Shi, Junzhe",
+   "Harris, Stephen",
+   "Zhang, Tongda",
+   "Chung, Chi Yung",
+   "Zhou, Guangmin",
+   "Tian, Jinpeng",
+   "Zhang, Xuan"
+  ],
+  "journal": "Energy &amp; Environmental Science",
+  "year": 2025,
+  "volume": "18",
+  "issue": "15",
+  "page": "7413-7426",
+  "article_number": null,
+  "ris_title": "Immediate remaining capacity estimation of heterogeneous second-life lithium-ion batteries via deep generative transfer learning"
+ },
+ "Reference_53.ris": {
+  "doi": "10.1016/j.energy.2024.132881",
+  "found": true,
+  "title": "A label-free battery state of health estimation method based on adversarial multi-domain adaptation network and relaxation voltage",
+  "authors": [
+   "Zhao, Xiaoyu",
+   "Wang, Zuolu",
+   "Miao, Haiyan",
+   "Yang, Wenxian",
+   "Gu, Fengshou",
+   "Ball, Andrew D."
+  ],
+  "journal": "Energy",
+  "year": 2024,
+  "volume": "308",
+  "issue": null,
+  "page": "132881",
+  "article_number": "132881",
+  "ris_title": "A label-free battery state of health estimation method based on adversarial multi-domain adaptation network and relaxation voltage"
+ },
+ "Reference_54.ris": {
+  "doi": "10.1016/j.jpowsour.2024.234696",
+  "found": true,
+  "title": "Domain generalization-based state-of-health estimation of lithium-ion batteries",
+  "authors": [
+   "Chen, Liping",
+   "Bao, Xinyuan",
+   "Lopes, António M.",
+   "Li, Xin",
+   "Kong, Huifang",
+   "Chai, Yi",
+   "Li, Penghua"
+  ],
+  "journal": "Journal of Power Sources",
+  "year": 2024,
+  "volume": "610",
+  "issue": null,
+  "page": "234696",
+  "article_number": "234696",
+  "ris_title": "Domain generalization-based state-of-health estimation of lithium-ion batteries"
+ },
+ "Reference_55.ris": {
+  "doi": "10.1049/enc2.12125",
+  "found": true,
+  "title": "State‐of‐health estimation of lithium‐ion batteries: A comprehensive literature review from cell to pack levels",
+  "authors": [
+   "Su, Lingzhi",
+   "Xu, Yan",
+   "Dong, Zhaoyang"
+  ],
+  "journal": "Energy Conversion and Economics",
+  "year": 2024,
+  "volume": "5",
+  "issue": "4",
+  "page": "224-242",
+  "article_number": null,
+  "ris_title": "State-of-health estimation of lithium-ion batteries: A comprehensive literature review from cell to pack levels"
+ },
+ "Reference_56.ris": {
+  "doi": "10.1016/j.rser.2025.116323",
+  "found": true,
+  "title": "Recent progress in state of health estimation for lithium-ion batteries: From laboratory to practical application",
+  "authors": [
+   "Fu, Shiyi",
+   "Fan, Hongtao",
+   "Jin, Zhaorui",
+   "Ji, Fan",
+   "Tao, Yulin",
+   "Dong, Yachao",
+   "Chen, Xunyuan",
+   "Shao, Minghao",
+   "Yuan, Shuyu",
+   "Wang, Yu",
+   "Sun, Yaojie"
+  ],
+  "journal": "Renewable and Sustainable Energy Reviews",
+  "year": 2026,
+  "volume": "226",
+  "issue": null,
+  "page": "116323",
+  "article_number": "116323",
+  "ris_title": "Recent progress in state of health estimation for lithium-ion batteries: From laboratory to practical application"
+ },
+ "Reference_57.ris": {
+  "doi": "10.1016/j.rineng.2026.109163",
+  "found": true,
+  "title": "Bridging the feature gap: Heterogeneous transfer learning for lithium-ion battery health estimation using one-shot data",
+  "authors": [
+   "Zhang, Mengchuan",
+   "Wang, Xuemei",
+   "Kang, Longyun",
+   "Xie, Di",
+   "Liang, Bohui"
+  ],
+  "journal": "Results in Engineering",
+  "year": 2026,
+  "volume": "29",
+  "issue": null,
+  "page": "109163",
+  "article_number": "109163",
+  "ris_title": "Bridging the feature gap: Heterogeneous transfer learning for lithium-ion battery health estimation using one-shot data"
+ }
+}
